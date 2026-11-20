@@ -1,0 +1,188 @@
+{
+  "100001": {
+    "title": "Pride and Prejudice",
+    "author": "Jane Austen",
+    "isbn": 100001,
+    "available": false
+  },
+  "100002": {
+    "title": "Great Expectations",
+    "author": "Charles Dickens",
+    "isbn": 100002,
+    "available": true
+  },
+  "100003": {
+    "title": "Jane Eyre",
+    "author": "Charlotte Bronte",
+    "isbn": 100003,
+    "available": true
+  },
+  "100004": {
+    "title": "Wuthering Heights",
+    "author": "Emily Bronte",
+    "isbn": 100004,
+    "available": true
+  },
+  "100005": {
+    "title": "1984",
+    "author": "George Orwell",
+    "isbn": 100005,
+    "available": true
+  },
+  "100006": {
+    "title": "Animal Farm",
+    "author": "George Orwell",
+    "isbn": 100006,
+    "available": true
+  },
+  "100007": {
+    "title": "The Great Gatsby",
+    "author": "F. Scott Fitzgerald",
+    "isbn": 100007,
+    "available": true
+  },
+  "100008": {
+    "title": "To Kill a Mockingbird",
+    "author": "Harper Lee",
+    "isbn": 100008,
+    "available": true
+  },
+  "100009": {
+    "title": "The Catcher in the Rye",
+    "author": "J. D. Salinger",
+    "isbn": 100009,
+    "available": true
+  },
+  "100010": {
+    "title": "Moby-Dick",
+    "author": "Herman Melville",
+    "isbn": 100010,
+    "available": true
+  },
+  "100011": {
+    "title": "The Adventures of Tom Sawyer",
+    "author": "Mark Twain",
+    "isbn": 100011,
+    "available": true
+  },
+  "100012": {
+    "title": "The Adventures of Huckleberry Finn",
+    "author": "Mark Twain",
+    "isbn": 100012,
+    "available": true
+  },
+  "100013": {
+    "title": "Frankenstein",
+    "author": "Mary Shelley",
+    "isbn": 100013,
+    "available": true
+  },
+  "100014": {
+    "title": "Dracula",
+    "author": "Bram Stoker",
+    "isbn": 100014,
+    "available": true
+  },
+  "100015": {
+    "title": "The Picture of Dorian Gray",
+    "author": "Oscar Wilde",
+    "isbn": 100015,
+    "available": true
+  },
+  "100016": {
+    "title": "The Count of Monte Cristo",
+    "author": "Alexandre Dumas",
+    "isbn": 100016,
+    "available": true
+  },
+  "100017": {
+    "title": "The Three Musketeers",
+    "author": "Alexandre Dumas",
+    "isbn": 100017,
+    "available": true
+  },
+  "100018": {
+    "title": "Les Miserables",
+    "author": "Victor Hugo",
+    "isbn": 100018,
+    "available": true
+  },
+  "100019": {
+    "title": "Don Quixote",
+    "author": "Miguel de Cervantes",
+    "isbn": 100019,
+    "available": true
+  },
+  "100020": {
+    "title": "War and Peace",
+    "author": "Leo Tolstoy",
+    "isbn": 100020,
+    "available": true
+  },
+  "100021": {
+    "title": "Anna Karenina",
+    "author": "Leo Tolstoy",
+    "isbn": 100021,
+    "available": true
+  },
+  "100022": {
+    "title": "Crime and Punishment",
+    "author": "Fyodor Dostoyevsky",
+    "isbn": 100022,
+    "available": true
+  },
+  "100023": {
+    "title": "The Brothers Karamazov",
+    "author": "Fyodor Dostoyevsky",
+    "isbn": 100023,
+    "available": true
+  },
+  "100024": {
+    "title": "The Odyssey",
+    "author": "Homer",
+    "isbn": 100024,
+    "available": true
+  },
+  "100025": {
+    "title": "Alice's Adventures in Wonderland",
+    "author": "Lewis Carroll",
+    "isbn": 100025,
+    "available": true
+  },
+  "100026": {
+    "title": "The Hobbit",
+    "author": "J. R. R. Tolkien",
+    "isbn": 100026,
+    "available": true
+  },
+  "100027": {
+    "title": "The Lord of the Rings",
+    "author": "J. R. R. Tolkien",
+    "isbn": 100027,
+    "available": true
+  },
+  "100028": {
+    "title": "The Old Man and the Sea",
+    "author": "Ernest Hemingway",
+    "isbn": 100028,
+    "available": true
+  },
+  "100029": {
+    "title": "Things Fall Apart",
+    "author": "Chinua Achebe",
+    "isbn": 100029,
+    "available": true
+  },
+  "100030": {
+    "title": "The Secret Garden",
+    "author": "Frances Hodgson Burnett",
+    "isbn": 100030,
+    "available": true
+  },
+  "100031": {
+    "title": "Gracious God",
+    "author": "isbanzaf",
+    "isbn": 100031,
+    "available": true
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "100001": {
+    "user": {
+      "name": "Abdul Basit",
+      "id": 0
+    },
+    "book": {
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "isbn": 100001,
+      "available": false
+    }
+  }
+}

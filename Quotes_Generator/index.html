@@ -13,44 +13,40 @@
             flex-direction: column;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
         }
-
         .card {
             background-color: #1e1e1e;
             padding: 2rem;
             border-radius: 12px;
             box-shadow: 0 4px 10px rgba(0,0,0,0.5);
-            max-width: 400px;
+            width: 350px;
             text-align: center;
+            margin-bottom: 1.5rem;
+        }
+        button, select, input {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 6px;
+            border: none;
+            box-sizing: border-box;
         }
         button {
-            margin-top: 1.5rem;
-            padding: 0.7rem 1.5rem;
-            font-size: 1rem;
-            border: none;
-            border-radius: 6px;
             background-color: #007bff;
             color: white;
+            font-weight: bold;
             cursor: pointer;
-        }
-        button:hover {
-            background-color: #0056b3;
-        }
-
-        .option{
-            display: flex;
-            flex-direction: column;
-            padding: 10px;
-
         }
     </style>
 </head>
-
 <body>
-    <div class="option">
-        <label for="Category">Select Quote Category</label>
+
+    <!-- FORM 1: GET a quote by Category -->
+    <div class="card">
+        <h3>🎲 Get a Quote</h3>
+        <form action="/" method="GET">
         <select id="Category" name="Category">
             <option value="Creativity">Creativivity</option>
             <option value="Motivation">Motivation</option>
@@ -63,28 +59,38 @@
             <option value="Success">Success</option>
             <option value="Life">Life</option>
         </select>
+            <button type="submit">Get Quote</button>
+        </form>
+
+        <p id="quote-text" style="font-size: 1.2rem; margin-top: 1.5rem;">
+            "{CURRENT_QUOTE}"
+        </p>
+        <h4 id="quote-author" style="color: #aaa;">- {CURRENT_AUTHOR}</h4>
     </div>
 
+    <!-- FORM 2: POST a new Quote -->
     <div class="card">
-        <p id="quote-text">Click the button to get a quote!</p>
-        <h4 id="quote-author"></h4>
-        <button onclick="getNewQuote()">New Quote 🎲</button>
+        <h3>➕ Add New Quote</h3>
+        <form action="/add" method="POST">
+            <input type="text" name="quote" placeholder="Enter quote..." required>
+            <input type="text" name="author" placeholder="Enter author..." required>
+        <select id="Category" name="Category">
+            <option value="Creativity">Creativivity</option>
+            <option value="Motivation">Motivation</option>
+            <option value="Programming">Programming</option>
+            <option value="Stoicism">Stoicism</option>
+            <option value="Leadership">Leadership</option>
+            <option value="Perseverance">Persevrance</option>
+            <option value="Wisdom">Wisdom</option>
+            <option value="Learning">Learning</option>
+            <option value="Success">Success</option>
+            <option value="Life">Life</option>
+        </select>
+            <button type="submit">Add Quote</button>
+        </form>
     </div>
+    
+    <a href="https://youtube.com"></a>
 
-    <script>
-        
-        async function getNewQuote() {
-
-            const category = document.getElementById("Category").value;
-          
-            const response = await fetch(`/api/quote?Category=${category}`);
-            
-           
-            const data = await response.json();
-            
-            document.getElementById('quote-text').innerText = `"${data.quotes}"`;
-            document.getElementById('quote-author').innerText = `- ${data.author}`;
-        }
-    </script>
 </body>
 </html>

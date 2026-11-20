@@ -1,0 +1,25 @@
+{
+  "1435870000": {
+    "username": "Basit",
+    "password": "Isbanzaf",
+    "account number": 1435870000,
+    "balance": 100,
+    "history": {}
+  },
+  "1435870001": {
+    "username": "ISbanz",
+    "password": "Isbanz",
+    "account number": 1435870001,
+    "balance": 2000,
+    "history": {
+      "0": {
+        "status": "Deposit",
+        "amount": 3000
+      },
+      "1": {
+        "status": "Withdraw",
+        "amount": 1000
+      }
+    }
+  }
+}

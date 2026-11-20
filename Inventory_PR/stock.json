@@ -1,0 +1,23 @@
+{
+  "samsung": {
+    "id": 1000,
+    "name": "samsung",
+    "price": 10000,
+    "quantity": "10",
+    "category": "gadget"
+  },
+  "Iphone": {
+    "id": 1001,
+    "name": "Iphone",
+    "price": 20000,
+    "quantity": "2",
+    "category": "gadget"
+  },
+  "pen": {
+    "id": 1002,
+    "name": "pen",
+    "price": 1000,
+    "quantity": 15,
+    "category": "education"
+  }
+}
